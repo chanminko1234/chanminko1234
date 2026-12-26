@@ -51,7 +51,7 @@ I am a **Lead Developer at Alex International Co., Ltd.** based in Thailand, spe
 
 - **Current Role**: Lead Developer at [Alex International Co., Ltd.](https://alexinternational.co.th/) (Thailand)
 - **Mobile Products**: Shipped multiple production iOS & Android apps across finance/utility, food discovery, and health/nutrition.
-- **Open-Source Tooling**: Building TypeScript libraries and CLIs for Southeast Asia payment slip parsing and AI diff security auditing.
+- **Open-Source Tooling**: Building TypeScript libraries and CLIs for Myanmar/Thai text normalization, Southeast Asia payment slip parsing, and AI diff security auditing.
 
 ---
 
@@ -99,6 +99,20 @@ I am a **Lead Developer at Alex International Co., Ltd.** based in Thailand, spe
 ---
 
 ## Open-Source Tools & Systems
+
+### [`@chanminko/sea-text-kit`](https://github.com/chanminko1234/sea-text-kit) — Myanmar & Thai Text Normalization & Segmentation Kit
+> *Zero-dependency, ESM-first TypeScript library for normalizing and segmenting real-world Myanmar and Thai text.*
+
+[![npm](https://img.shields.io/badge/npm-%40chanminko%2Fsea--text--kit-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/@chanminko/sea-text-kit)
+[![GitHub](https://img.shields.io/badge/GitHub-sea--text--kit-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chanminko1234/sea-text-kit)
+[![TypeScript](https://img.shields.io/badge/TypeScript-Zero_Dependencies-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/chanminko1234/sea-text-kit)
+
+- **Key Highlights**:
+  - **Myanmar Unicode & Zawgyi Pipeline**: Encoding detection (`unicode | zawgyi | mixed | neutral`) with non-fatal warnings, Zawgyi-to-Unicode conversion, canonical mark reordering, and syllable breaking keeping kinzi & asat attached.
+  - **Thai Normalization & Segmentation**: Sara Am (`ำ`) & tone-mark NFC parity while preserving English loanwords, plus zero-dependency word/cluster segmentation.
+  - **Shared SEA Search & Date Utilities**: Invisible-character cleanup, Myanmar/Thai/ASCII digit conversion, Buddhist Era (`พ.ศ.`) date conversion preserving ISO dates & phone/ID numbers, and `normalizeForSearch()`.
+
+---
 
 ### [`sea-slip-parser`](https://github.com/chanminko1234/sea-slip-parser) — Southeast Asia Payment Slip & Receipt Parser
 > *Offline-first Southeast Asia payment slip & receipt parser (KBZPay, WavePay, Thai PromptPay) with QR/EMVCo decoding, local OCR, and strict Zod JSON schema validation.*
